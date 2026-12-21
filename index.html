@@ -150,7 +150,7 @@ p{margin:0}
 .stats div{padding:22px 4px;display:grid;gap:2px}
 .stats strong{font:800 2rem/1 var(--f-display);color:var(--hero-fg);font-variant-numeric:tabular-nums}
 .stats span{font-size:.85rem;color:var(--hero-muted)}
-.stats-value div{padding:22px 16px 22px 0}.stats-value strong{font-size:1.2rem;line-height:1.2;font-variant-numeric:normal}.stats-value span{line-height:1.4}.stats .review-proof span{color:inherit;font-size:inherit;font-weight:inherit}
+.stats-value div{padding:22px 16px 22px 0;align-content:start}.stats-value strong{font-size:1.2rem;line-height:1.2;font-variant-numeric:normal}.stats-value span{line-height:1.4}.stats-label{margin:0;padding-top:22px;border-top:1px solid var(--hero-line);font-family:var(--f-mono);font-size:.75rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}.stats-label+.stats{border-top:0}.stats-wrap{grid-column:1/-1}.stats .review-proof span{color:inherit;font-size:inherit;font-weight:inherit}
 @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:56px 40px}.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.hero .wrap{padding-block:28px 32px;gap:28px}.hero h1{margin:8px 0 8px}.hero .tag{display:none}.hero .actions{margin-top:18px}.hero .actions .btn{flex:1 1 100%;text-align:center}}
 
@@ -397,12 +397,13 @@ footer .vals{margin-top:12px;font-weight:600}
     </svg><span class="sealmark" aria-hidden="true"><i></i></span></div>
   </div>
   <div class="wrap">
-    <div class="stats stats-value" aria-label="What you get">
+    <div class="stats-wrap"><p class="stats-label">What you get from a free review</p>
+    <div class="stats stats-value" aria-label="What you get from a free review">
       <div><strong>A recruiter's read</strong><span>From someone with 20+ years on the hiring side, not a template</span></div>
       <div><strong>Built for your role</strong><span>Tailored to the job you want next</span></div>
       <div><strong>Your top 3 fixes</strong><span>A clear plan, not a vague critique</span></div>
       <div><strong>Free to start</strong><span>A free resume review or strategy session</span><span class="review-proof" id="review-proof" data-review-count="18" data-review-since="November" data-review-last="2026-12-15" style="color:var(--hero-fg);font-weight:600;margin-top:6px"><span class="rv-count">18</span> reviews sent since <span class="rv-since">November</span>. Latest: <span class="rv-when">Dec 15</span></span></div>
-    </div>
+    </div></div>
   </div>
 </section>
 
