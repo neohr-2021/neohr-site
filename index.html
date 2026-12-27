@@ -402,7 +402,7 @@ footer .vals{margin-top:12px;font-weight:600}
       <div><strong>A recruiter's read</strong><span>From someone with 20+ years on the hiring side, not a template</span></div>
       <div><strong>Built for your role</strong><span>Tailored to the job you want next</span></div>
       <div><strong>Your top 3 fixes</strong><span>A clear plan, not a vague critique</span></div>
-      <div><strong>Free to start</strong><span>A free resume review or strategy session</span><span class="review-proof" id="review-proof" data-review-count="18" data-review-since="November" data-review-last="2026-12-15" style="color:var(--hero-fg);font-weight:600;margin-top:6px"><span class="rv-count">18</span> reviews sent since <span class="rv-since">November</span>. Latest: <span class="rv-when">Dec 15</span></span></div>
+      <div><strong>Free to start</strong><span>A free resume review or strategy session</span><span class="review-proof" id="review-proof" data-review-count="18" data-review-since="November" data-review-last="2026-12-15" style="color:var(--hero-fg);font-weight:600;margin-top:6px"><span class="rv-count">18</span> reviews sent since <span class="rv-since">November</span>.<span class="rv-recent" hidden> Latest: <span class="rv-when">Dec 15</span></span></span></div>
     </div></div>
   </div>
 </section>
@@ -906,7 +906,7 @@ footer .vals{margin-top:12px;font-weight:600}
   </div>
 </section>
 </main>
-<script>(function(){document.querySelectorAll('[data-review-last]').forEach(function(el){var d=new Date(el.getAttribute('data-review-last')+'T12:00:00'),n=Math.floor((Date.now()-d)/864e5),t=el.querySelector('.rv-when');if(!t||isNaN(n)||n<0)return;t.textContent=n<1?'today':n<2?'yesterday':n<=21?n+' days ago':t.textContent;});})();</script>
+<script>(function(){document.querySelectorAll('[data-review-last]').forEach(function(el){var d=new Date(el.getAttribute('data-review-last')+'T12:00:00'),n=Math.floor((Date.now()-d)/864e5),t=el.querySelector('.rv-when');if(!t||isNaN(n)||n<0)return;t.textContent=n<1?'today':n<2?'yesterday':n+' days ago';var r=el.querySelector('.rv-recent');if(r)r.hidden=n>7;});})();</script>
 
 <footer>
   <div class="wrap">
